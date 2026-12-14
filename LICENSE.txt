@@ -1,0 +1,41 @@
+ACCESSIBILITY FOR ALL - TERMS OF USE
+For the download edition, version 1.0.0. Last updated: December 13, 2026.
+
+Accessibility For All ("the app") is made by Sukrit. It is free. By using it,
+you agree to these terms.
+
+1. USING THE APP
+   You may install and use the app on any computer you use, at no cost, for any
+   lawful purpose.
+
+2. WHAT YOU MAY NOT DO
+   The app is not open source. You may not sell or rent it, change it, or
+   publish or hand out copies of it. To share it, share the link to its
+   official page, so that everyone gets the genuine, current version.
+   You may not decompile or reverse-engineer it, except where the law allows
+   that in spite of this term. Keep these terms and the credits with the app.
+
+3. OTHER PEOPLE'S WORK IN THE APP
+   The app includes open-source software and openly licensed data. They are
+   listed in "Credits and licenses.txt", with their licenses in the "Licenses"
+   folder. Those licenses apply to those parts, and nothing in these terms
+   takes away any right they give you. For example, the keyboard's word list
+   may be shared under its own license, CC BY-SA 4.0.
+
+4. NO WARRANTY
+   The app is provided "as is", without warranty of any kind, express or
+   implied, including any warranty that it is fit for a particular purpose or
+   that it works without errors or interruptions. You use it at your own risk.
+
+5. LIMITATION OF LIABILITY
+   To the fullest extent the law allows, the maker of the app is not liable for
+   any damages or losses of any kind that result from using the app or from
+   being unable to use it, even if told that they were possible.
+
+6. GAMES AND OTHER PROGRAMS
+   Some games and services forbid auto-clickers, macros or other automatic
+   input. Following their rules is up to you.
+
+7. CHANGES
+   A newer version of the app may come with new terms. These terms apply to
+   this version.
