@@ -1,12 +1,40 @@
 # Accessibility For All
 
-**Use your whole Windows PC by moving the pointer: clicking, typing and dictation without a click.**
+**Complete use of your computer without ever having to click!**
 
-Rest the pointer and Accessibility For All clicks for you. It can also scroll, drag, type with an on-screen keyboard, type what you say, hold down keys for games, and replay what you did. Someone who can move a mouse, trackball or touchpad, but can't click or use a keyboard, can use the whole computer with it.
+This is designed specifically for those who are disabled, suffer from chronic pain, or have conditions such as repetitive stress injury or carpal tunnel syndrome that make it difficult to click or use the keyboard.
+
+I initially made this for myself! As someone who can no longer type on a regular keyboard and has extreme difficulty clicking a mouse, I've been cycling through the best programs for over a decade, grateful every time a new tool pops up. I believe this tool surpasses them all (at least for my needs).
+
+The best part is that everything is completely designed to be click-free. The keyboard, toolbar, and game mode all have a move button which you hover over to move, instead of having to switch to the click and drag mode, saving hundreds of annoying, repetitive motions throughout the day. Every button and setting on the toolbar is designed to operate without clicking, so it's really intuitive and easy to constantly switch settings according to need. The mouse automatically doesn't register over the keyboard, so there are no annoying double clicks. And there are many more quality-of-life efficiencies that make using the mouse fun again!
 
 It's free, and everything happens on your PC: the app sends nothing over the internet.
 
-<!-- STORE LINK: when the Microsoft Store listing is public, put this section here (and keep it first):
+## What it does
+
+- **Clicking by resting the pointer**: left, right, double, middle, drag and scroll, each for one click or locked on. A ring counts down before every click, and you choose how long to rest, from 0.2 to 2 seconds.
+- **Auto-clicker**: choose Auto on the toolbar, then rest the pointer for rapid clicking, up to 50 clicks a second, with optional random position and timing. Move away to stop.
+- **On-screen keyboard**: word suggestions that learn your words, custom keys, and a layer of function keys, shortcuts, volume and window controls. Keys press when you rest on them, with their own hover time. It learns nothing typed into password boxes.
+- **Dictation** (in the download with dictation): speak, and your words are typed into any app, with punctuation and capital letters added for you. Your words can appear each time you pause, or all at once when you finish. Spoken commands such as "new line", "delete that" and "copy that" do what they say.
+  - **Accuracy:** it runs on NVIDIA's Parakeet speech model, which was ranked **#1 on Hugging Face's Open ASR Leaderboard** when it came out in May 2025. On the leaderboard's English tests it gets about 94 of every 100 words right, and more than 98 of every 100 on clear recordings of read speech. That's fewer mistakes than OpenAI's well-known Whisper large-v3, and fewer than paid cloud speech services from Google and AssemblyAI on the same tests.[^asr]
+  - **Privacy:** it all happens on your PC. Unlike cloud dictation apps such as Wispr Flow, your voice never leaves your computer.[^cloud]
+- **Macros**: record your clicks, typing and scrolling, and play them back at the speed you choose, as many times as you like or until you stop them.
+- **Game pad**: keys that stay held down, a WASD or arrow-key direction block, and help for games where the mouse turns the camera, so games made for the keyboard can be played with only a mouse.
+- **A toolbar you can arrange**: move it, make it vertical or bigger, hide it while unused, and keep only the buttons you use.
+- **Opens when you sign in to Windows**, if you want.
+
+## My setup: first steps after downloading
+
+The first steps I would take after downloading are to emulate my personal setup:
+
+1. Hover over **Settings** and change **Hover time before a click** to whatever is optimal for you. I use 0.3 seconds. It even allows me to play bullet chess!
+2. Change **Countdown ring size** (on the same tab) to whatever percentage envelops the pointer.
+3. On the **Toolbar** tab, turn on **Vertical toolbar** (less annoying for my workflow). You can also turn on **Hide the toolbar while I am not using it**, so that the toolbar collapses after a few seconds (or however long you choose) if you want to watch a movie or something.
+4. Also on the **Toolbar** tab, remove the buttons you won't need, so the toolbar doesn't get clogged.
+
+I hope this helps!
+
+<!-- STORE LINK: when the Microsoft Store listing is public, put this section here (keep it before Download):
 
 ## Get it from the Microsoft Store (recommended)
 
@@ -40,16 +68,6 @@ The app starts **Paused**. Rest the pointer on the Paused button until it says O
 Two guides come with the app, in its folder and in Settings, About: the **GitHub Quick Guide**, the basics on one page, and the **GitHub Full Guide**, every button and setting step by step, with pictures. Both open in your web browser.
 
 If Windows says **Smart App Control** blocked the app, that PC only runs programs Windows already trusts, and Windows can't make an exception for one program.
-
-## What it does
-
-- **Clicking by resting the pointer**: left, right, double, middle, drag and scroll, each for one click or locked on, plus rapid auto-clicking. A ring counts down before every click.
-- **On-screen keyboard**: word suggestions that learn your words, custom keys, and a layer of function keys, shortcuts, volume and window controls. It learns nothing typed into password boxes.
-- **Dictation** (in the download with dictation): speak, and your words are typed, by a speech model running on your PC. Spoken commands such as "new line" and "delete that".
-- **Game pad**: keys that stay held down, a direction block, and help for games where the mouse turns the camera.
-- **Macros**: record what you do and play it back.
-- **A toolbar you can arrange**: move it, make it vertical or bigger, hide it while unused, and keep only the buttons you use.
-- **Opens when you sign in to Windows**, if you want.
 
 ## What it can't do
 
@@ -103,3 +121,7 @@ Accessibility For All is **free, but not open source**. This repository holds on
 ## Questions and problems
 
 Please use the **Issues** tab at the top of this page to report a problem or ask a question. Issues are public, so please leave out personal information. Replies may take a while.
+
+[^asr]: Word error rates, lower is better. Parakeet TDT 0.6B v2: 6.05% averaged over the leaderboard's eight English test sets, and 1.69% on LibriSpeech test-clean ([NVIDIA's model card](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2)). Ranked #1 at release: [NVIDIA](https://developer.nvidia.com/blog/nvidia-speech-ai-models-deliver-industry-leading-accuracy-and-performance/). Same tests: AssemblyAI Universal 3 Pro 6.21%, Google Chirp v2 6.42%, OpenAI Whisper large-v3 7.44% ([Open ASR Leaderboard paper, results as of March 2026](https://arxiv.org/abs/2510.06961v4)). These figures are for NVIDIA's full model; the app uses a compact 8-bit version of it.
+
+[^cloud]: Wispr Flow says it uses cloud-based speech recognition, sending your audio to its servers to be turned into text ([Wispr Flow](https://wisprflow.ai/dictation-blogs/is-wispr-flow-safe-security-and-privacy)).
