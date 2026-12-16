@@ -108,8 +108,8 @@ Accessibility For All is built on the work of these open-source projects and ope
 - **Speech recognition model:** [Parakeet TDT 0.6B v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) by NVIDIA, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), in the ONNX version quantized to 8-bit integers by the k2-fsa project.
 - **Speech engine:** [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) by the k2-fsa project (Next-gen Kaldi), Apache 2.0, which includes kaldi-native-fbank, kaldi-decoder, kaldifst and OpenFst, simple-sentencepiece, JSON for Modern C++ by Niels Lohmann, and utf8proc.
 - **Voice activity detection:** [Silero VAD](https://github.com/snakers4/silero-vad) by the Silero Team, MIT.
-- **[ONNX Runtime](https://github.com/microsoft/onnxruntime)** by Microsoft, MIT.
-- **Word suggestions:** [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer, data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It includes the SUBTLEX word lists by Marc Brysbaert and colleagues, data from OpenSubtitles, Google Books Ngram data and other sources.
+- **[ONNX Runtime](https://github.com/microsoft/onnxruntime)** by Microsoft, MIT. It includes [Eigen](https://gitlab.com/libeigen/eigen), under the Mozilla Public License 2.0, whose source code is available at that link.
+- **Word suggestions:** [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer, data under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It includes the freely available [SUBTLEX](http://crr.ugent.be/programs-data/subtitle-frequencies) word lists by Marc Brysbaert and colleagues, data from OpenSubtitles, [Google Books Ngram Viewer](http://books.google.com/ngrams) data and other sources. The app keeps the 40,000 most common English words, minus a short list of offensive ones, and shares that list under the same CC BY-SA 4.0 license.
 - **The [Go](https://go.dev) programming language** and its libraries, by the Go Authors, BSD 3-Clause, and the Go fonts by Bigelow & Holmes.
 - **The guides' pictures** are lettered in [Selawik](https://github.com/microsoft/Selawik) by Microsoft, SIL Open Font License 1.1.
 
