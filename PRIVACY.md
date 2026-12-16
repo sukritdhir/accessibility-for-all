@@ -1,6 +1,6 @@
 # Accessibility For All: Privacy statement
 
-For the download edition, version 1.0.0. Last updated: December 13, 2026.
+For the download edition, version 1.0.0. Last updated: December 16, 2026.
 
 This statement covers Accessibility For All ("the app") as downloaded from its page on GitHub. The app is made by Sukrit. This statement explains what information the app uses, where that information is kept, and the choices you have.
 
@@ -16,7 +16,7 @@ This version of the app works on your PC alone. It does not connect to the inter
 
 ## Information the app saves on your PC
 
-- Your settings.
+- Your settings, including when you accepted the terms of use.
 - Words you type with the app's keyboard or dictate, and how often you use them, so the keyboard can suggest them later. The keyboard does not learn from, or suggest words in, password boxes (boxes that tell Windows they are password boxes, as almost all do).
 - Custom keys and macros you create, including any text, keys and pointer movements they contain.
 - Technical log files that help find and fix problems. They contain no text you typed or said.

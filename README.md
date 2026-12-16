@@ -53,7 +53,7 @@ Two downloads of the same app. Pick one:
 | Download | Size | Choose it if |
 |---|---|---|
 | **With dictation** | about 450 MB (about 660 MB unpacked) | You want to type by speaking. Speech is turned into text on your PC, so this download includes the speech files. It needs about 1 GB of memory while you dictate. |
-| **Without dictation** | about 3.5 MB | You don't need to type by speaking, or you're short on disk space. Everything else is the same. |
+| **Without dictation** | about 3.7 MB | You don't need to type by speaking, or you're short on disk space. Everything else is the same. |
 
 **[Download from the latest release](https://github.com/sukritdhir/accessibility-for-all/releases/latest)**: under *Assets*, choose `AccessibilityForAll-1.0.0-with-dictation.zip` or `AccessibilityForAll-1.0.0-without-dictation.zip`.
 
@@ -63,6 +63,7 @@ Two downloads of the same app. Pick one:
 2. Right-click the zip file, choose **Extract All**, then **Extract**. You get a folder called **Accessibility For All**. The app runs from that folder, so keep it somewhere it can stay, such as your Documents folder.
 3. Open **AccessibilityForAll.exe** in that folder.
 4. The first time, Windows may say **"Windows protected your PC"**, because the app is new to Windows. Choose **More info**, then **Run anyway**. Windows asks only once.
+5. The first time, the app shows its **terms of use**. Rest the pointer on **Next** to read them page by page, then on **I agree**.
 
 The app starts **Paused**. Rest the pointer on the Paused button until it says On, then rest anywhere to click.
 
@@ -99,7 +100,7 @@ Accessibility For All works on your PC alone and sends nothing over the internet
 
 ## Terms of use
 
-The app is free to use: see the [terms of use](LICENSE.txt).
+The app is free to use. The first time it opens, it asks you to accept its [terms of use](LICENSE.txt); you can read them again at any time in Settings, About.
 
 ## Credits
 

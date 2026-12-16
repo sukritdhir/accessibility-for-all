@@ -1,41 +1,133 @@
 ACCESSIBILITY FOR ALL - TERMS OF USE
-For the download edition, version 1.0.0. Last updated: December 13, 2026.
+For the download edition, version 1.0.0. Last updated: December 16, 2026.
 
-Accessibility For All ("the app") is made by Sukrit. It is free. By using it,
-you agree to these terms.
+Please read these terms carefully. The first time the app opens, it asks you
+to accept them. If you do not accept them, do not install or use the app.
 
-1. USING THE APP
-   You may install and use the app on any computer you use, at no cost, for any
-   lawful purpose.
+1. AN AGREEMENT BETWEEN YOU AND THE MAKER
+   These terms are an agreement between you and Sukrit, who makes
+   Accessibility For All ("the app") and is called "the maker" here. You
+   accept them by choosing "I agree" in the app, or by installing or using
+   the app. If you are under 18, or under the age of majority where you
+   live, a parent or guardian must accept them for you and is responsible
+   for your use of the app.
 
-2. WHAT YOU MAY NOT DO
-   The app is not open source. You may not sell or rent it, change it, or
-   publish or hand out copies of it. To share it, share the link to its
-   official page, so that everyone gets the genuine, current version.
-   You may not decompile or reverse-engineer it, except where the law allows
-   that in spite of this term. Keep these terms and the credits with the app.
+2. USING THE APP
+   The app is free. The maker gives you a personal, non-exclusive,
+   non-transferable license to install and use the app on computers you
+   use, for any lawful purpose, for as long as you follow these terms. The
+   app is licensed to you, not sold. The maker keeps all rights that these
+   terms do not give you.
 
-3. OTHER PEOPLE'S WORK IN THE APP
+3. WHAT YOU MAY NOT DO
+   The app is not open source. You may not:
+   - sell, rent, lease or sublicense the app, or charge for it;
+   - change it, or publish or hand out copies of it. To share it, share
+     the link to its official page,
+     https://github.com/sukritdhir/accessibility-for-all, so that everyone
+     gets the genuine, current version;
+   - remove or change its credits, notices or these terms;
+   - decompile, disassemble or reverse-engineer it, except where the law
+     allows that in spite of this term;
+   - use it to break the law or to harm anyone.
+
+   Keep these terms and the credits with the app.
+
+4. WHAT THE APP DOES IS YOUR RESPONSIBILITY
+   The app clicks, types, scrolls, holds keys and plays back macros for you,
+   and dictation turns what you say into typed text. These actions happen
+   on your computer as if you had made them yourself. You are responsible
+   for them and for their results. A click can land in the wrong place, a
+   key can repeat, a macro can run longer than you meant, and dictation can
+   mishear you. Check anything important before you send, buy, delete,
+   confirm or submit it.
+
+   Do not rely on the app where a mistake, delay or failure could cause
+   injury, death, damage to property, financial loss or other serious harm:
+   for example, to call for help in an emergency, to operate medical,
+   safety or other critical equipment, or to make payments or trades. Keep
+   another way to use your computer and to get help, in case the app stops
+   working. Keep backups of your files.
+
+   The app is not a medical device. It is not meant to diagnose, treat or
+   prevent any condition.
+
+5. OTHER PEOPLE'S WORK IN THE APP
    The app includes open-source software and openly licensed data. They are
-   listed in "Credits and licenses.txt", with their licenses in the "Licenses"
-   folder. Those licenses apply to those parts, and nothing in these terms
-   takes away any right they give you. For example, the keyboard's word list
-   may be shared under its own license, CC BY-SA 4.0.
+   listed in "Credits and licenses.txt", with their licenses in the
+   "Licenses" folder. Those licenses apply to those parts, and nothing in
+   these terms takes away any right they give you. For example, the
+   keyboard's word list may be shared under its own license, CC BY-SA 4.0.
 
-4. NO WARRANTY
-   The app is provided "as is", without warranty of any kind, express or
-   implied, including any warranty that it is fit for a particular purpose or
-   that it works without errors or interruptions. You use it at your own risk.
+6. NO WARRANTY
+   THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND
+   WITHOUT WARRANTY OF ANY KIND. TO THE FULLEST EXTENT THE LAW ALLOWS, THE
+   MAKER DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED OR STATUTORY,
+   INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, TITLE, NON-INFRINGEMENT OR ACCURACY, AND ANY WARRANTY THAT THE
+   APP WILL WORK WITHOUT ERRORS OR INTERRUPTIONS, WORK WITH OTHER SOFTWARE,
+   GAMES OR DEVICES, OR DO WHAT YOU EXPECT. THE MAKER DOES NOT PROMISE TO
+   FIX ERRORS, GIVE SUPPORT OR RELEASE UPDATES. YOU USE THE APP AT YOUR OWN
+   RISK.
 
-5. LIMITATION OF LIABILITY
-   To the fullest extent the law allows, the maker of the app is not liable for
-   any damages or losses of any kind that result from using the app or from
-   being unable to use it, even if told that they were possible.
+7. LIMITATION OF LIABILITY
+   TO THE FULLEST EXTENT THE LAW ALLOWS, THE MAKER IS NOT LIABLE TO YOU OR
+   TO ANYONE ELSE FOR ANY DAMAGES OR LOSSES OF ANY KIND THAT ARISE FROM OR
+   RELATE TO THE APP OR THESE TERMS, INCLUDING DIRECT, INDIRECT, INCIDENTAL,
+   SPECIAL, CONSEQUENTIAL, EXEMPLARY AND PUNITIVE DAMAGES, AND LOSS OF DATA,
+   FILES, WORK, MONEY, PROFITS, ACCOUNTS, GAME PROGRESS OR ACCESS, OR DAMAGE
+   TO DEVICES, WHETHER THE CLAIM IS BASED ON CONTRACT, TORT (INCLUDING
+   NEGLIGENCE), STRICT LIABILITY OR ANYTHING ELSE, AND EVEN IF THE MAKER WAS
+   TOLD THAT SUCH DAMAGES OR LOSSES WERE POSSIBLE.
 
-6. GAMES AND OTHER PROGRAMS
-   Some games and services forbid auto-clickers, macros or other automatic
-   input. Following their rules is up to you.
+   IF THE MAKER IS FOUND LIABLE ANYWAY, THE MAKER'S TOTAL LIABILITY FOR ALL
+   CLAIMS TOGETHER IS LIMITED TO 100 US DOLLARS.
 
-7. CHANGES
-   A newer version of the app may come with new terms. These terms apply to
-   this version.
+   Some places do not allow some of these exclusions or limits. Where that
+   is so, they apply as far as the law allows, and nothing in these terms
+   limits any liability that the law does not allow to be limited.
+
+8. COVERING THE MAKER'S COSTS (INDEMNITY)
+   To the extent the law allows, you will defend, indemnify and hold
+   harmless the maker against any claims, losses, damages, liabilities,
+   costs and expenses, including reasonable legal fees, that arise from
+   your use or misuse of the app, from what the app does on your
+   instructions, from your breaking these terms or the law, or from your
+   breaking the rules of any game, website or service.
+
+9. GAMES AND OTHER PROGRAMS
+   Some games, websites and services forbid auto-clickers, macros or other
+   automatic input, and may suspend or ban accounts that use them.
+   Following their rules is up to you. The maker is not responsible for any
+   penalty, ban or loss that results.
+
+10. YOUR PRIVACY
+   How the app handles your information is explained in "Privacy.txt", in
+   the app's folder.
+
+11. WHEN THESE TERMS END
+   Your license ends automatically if you break these terms. You can end
+   it at any time by deleting the app. When it ends, stop using the app and
+   delete it. Sections 4 and 6 to 13 still apply after it ends.
+
+12. CALIFORNIA LAW AND COURTS
+   These terms are governed by the laws of the State of California and by
+   the federal laws of the United States that apply, without regard to
+   conflict-of-law rules. Any dispute that arises from or relates to the app
+   or these terms must be brought only in the state or federal courts
+   located in California, and you and the maker both consent to the
+   jurisdiction of those courts. This does not take away any right that the
+   mandatory laws of the place where you live give you.
+
+13. GENERAL
+   If any part of these terms is found invalid or unenforceable, it is
+   limited or removed only as much as needed, and the rest stays in force.
+   If the maker does not enforce a term at once, the maker has not given it
+   up. You may not transfer your rights under these terms; the maker may
+   transfer them. These terms, together with the privacy statement and the
+   licenses of the third-party parts, are the whole agreement between you
+   and the maker about the app. Headings are only for convenience.
+
+14. CHANGES
+   A newer version of the app may come with new terms, and it will ask you
+   to accept them. These terms apply to this version.
