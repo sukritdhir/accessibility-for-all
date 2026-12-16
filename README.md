@@ -10,7 +10,7 @@ The best part is that this app was designed from the ground up to be completely 
 
 The keyboard, toolbar, and game mode all have a move button which you hover over to move, instead of having to switch to the click and drag mode, saving hundreds of annoying, repetitive motions throughout the day. Every button and setting on the toolbar is designed to operate without clicking, so it's really intuitive and easy to constantly switch settings according to need. The mouse automatically doesn't register over the keyboard, so there are no annoying double clicks. And there are many more quality-of-life efficiencies that make using the mouse fun again!
 
-It's free, and you have complete privacy. Everything happens locally on your PC, so the app sends nothing over the internet.
+**It's free, and you have complete privacy.** Everything happens locally on your PC, so the app sends nothing over the internet.
 
 ## What it does
 
