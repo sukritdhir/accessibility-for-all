@@ -4,24 +4,25 @@
 
 This is designed specifically for those who are disabled, suffer from chronic pain, or have conditions such as repetitive stress injury or carpal tunnel syndrome that make it difficult to click or use the keyboard.
 
-I initially made this for myself! As someone who can no longer type on a regular keyboard and has extreme difficulty clicking a mouse, I've been cycling through the best programs for over a decade, grateful every time a new tool pops up. I believe this tool surpasses them all (at least for my needs).
+I initially made this for myself. As someone who can no longer type on a regular keyboard and has extreme difficulty clicking a mouse, I've been cycling through the best programs for over a decade, grateful every time a new tool pops up. I believe this tool surpasses them all (at least for my needs).
 
-The best part is that everything is completely designed to be click-free. The keyboard, toolbar, and game mode all have a move button which you hover over to move, instead of having to switch to the click and drag mode, saving hundreds of annoying, repetitive motions throughout the day. Every button and setting on the toolbar is designed to operate without clicking, so it's really intuitive and easy to constantly switch settings according to need. The mouse automatically doesn't register over the keyboard, so there are no annoying double clicks. And there are many more quality-of-life efficiencies that make using the mouse fun again!
+The best part is that this app was designed from the ground up to be completely click-free.
 
-It's free, and everything happens on your PC: the app sends nothing over the internet.
+The keyboard, toolbar, and game mode all have a move button which you hover over to move, instead of having to switch to the click and drag mode, saving hundreds of annoying, repetitive motions throughout the day. Every button and setting on the toolbar is designed to operate without clicking, so it's really intuitive and easy to constantly switch settings according to need. The mouse automatically doesn't register over the keyboard, so there are no annoying double clicks. And there are many more quality-of-life efficiencies that make using the mouse fun again!
+
+It's free, and you have complete privacy. Everything happens locally on your PC, so the app sends nothing over the internet.
 
 ## What it does
 
 - **Clicking by resting the pointer**: left, right, double, middle, drag and scroll, each for one click or locked on. A ring counts down before every click, and you choose how long to rest, from 0.2 to 2 seconds.
 - **Auto-clicker**: choose Auto on the toolbar, then rest the pointer for rapid clicking, up to 50 clicks a second, with optional random position and timing. Move away to stop.
-- **On-screen keyboard**: word suggestions that learn your words, custom keys, and a layer of function keys, shortcuts, volume and window controls. Keys press when you rest on them, with their own hover time. It learns nothing typed into password boxes.
-- **Dictation** (in the download with dictation): speak, and your words are typed into any app, with punctuation and capital letters added for you. Your words can appear each time you pause, or all at once when you finish. Spoken commands such as "new line", "delete that" and "copy that" do what they say.
+- **On-screen keyboard**: word suggestions that learn your words, custom keys, and a layer of function keys, shortcuts, volume and window controls. Keys press when you rest on them, with their own hover time.
+- **Dictation** (in the version with dictation): speak, and your words are typed into any text box, with punctuation and capital letters added for you. Your words can appear each time you pause (like Google and Siri), or all at once when you finish (like Wispr Flow). Spoken commands such as "new line", "delete that" and "copy that" do what they say.
   - **Accuracy:** it runs on NVIDIA's Parakeet speech model, which was ranked **#1 on Hugging Face's Open ASR Leaderboard** when it came out in May 2025. On the leaderboard's English tests it gets about 94 of every 100 words right, and more than 98 of every 100 on clear recordings of read speech. That's fewer mistakes than OpenAI's well-known Whisper large-v3, and fewer than paid cloud speech services from Google and AssemblyAI on the same tests.[^asr]
   - **Privacy:** it all happens on your PC. Unlike cloud dictation apps such as Wispr Flow, your voice never leaves your computer.[^cloud]
 - **Macros**: record your clicks, typing and scrolling, and play them back at the speed you choose, as many times as you like or until you stop them.
 - **Game pad**: keys that stay held down, a WASD or arrow-key direction block, and help for games where the mouse turns the camera, so games made for the keyboard can be played with only a mouse.
 - **A toolbar you can arrange**: move it, make it vertical or bigger, hide it while unused, and keep only the buttons you use.
-- **Opens when you sign in to Windows**, if you want.
 
 ## My setup: first steps after downloading
 
@@ -116,7 +117,7 @@ The speech model, speech engine, voice activity detection and ONNX Runtime are o
 
 ## About this repository
 
-Accessibility For All is **free, but not open source**. This repository holds only these pages and the downloads; the app's source code is private. The *Source code* files that GitHub adds to every release contain only these pages, not the app.
+Accessibility For All is **entirely free**. This repository holds the downloads and these pages, not the app's source code. The *Source code* files that GitHub adds to every release contain only these pages, so download one of the two zip files instead.
 
 ## Questions and problems
 
